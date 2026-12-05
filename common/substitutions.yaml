@@ -1,9 +1,2 @@
 substitutions:
   publish_heartbeat: 60s
-
-  # time
-  time_timezone: "!secret home_timezone"
-
-  # sun
-  sun_latitude: "!secret home_latitude"
-  sun_longitude: "!secret home_longitude"

@@ -4,6 +4,6 @@ packages:
   time: !include time.yaml
 
 sun:
-  latitude: ${sun_latitude}
-  longitude: ${sun_longitude}
+  latitude: !secret home_latitude
+  longitude: !secret home_longitude
 
